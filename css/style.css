@@ -1,0 +1,1133 @@
+@import "tailwindcss";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Libre Baskerville', serif;
+    font-style: italic;
+}
+
+
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto auto auto auto auto auto auto auto auto;
+    grid-template-areas:
+        "header"
+        "main"
+        "nav"
+        "sobre"
+        "eventos"
+        "libros_proyectos"
+        "equipos"
+        "galeria"
+        "contacto"
+        "social"
+        "footer"
+    ;
+}
+
+#inicio {
+    grid-area: main;
+}
+
+#equipos {
+    grid-area: equipos;
+}
+
+#contacto {
+    grid-area: contacto;
+}
+
+#social-sidebar {
+    grid-area: social;
+}
+
+#footer {
+    grid-area: footer;
+}
+
+#main-nav {
+    grid-area: nav;
+    position: sticky;
+    top: 15vh;
+    left: 0;
+    width: 100%;
+    max-width: 100%;
+    z-index: 1000;
+    padding: 0 20px;
+    margin: 0;
+    box-sizing: border-box;
+    background-color: #002878;
+
+}
+
+#main-nav .nav-tabs {
+    border-bottom: none;
+    justify-content: center;
+}
+
+#main-nav .nav-link {
+    color: white;
+}
+
+#main-nav .nav-link.active,
+#main-nav .nav-link:hover {
+    color: #e8f1ff;
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+#main-nav .dropdown-menu {
+    min-width: 220px;
+}
+
+#main-nav .dropdown-menu a {
+    color: #002878;
+}
+
+#main-nav .dropdown-menu a:hover {
+    background-color: #eef2fb;
+}
+
+#main-nav .dropdown-toggle::after {
+    border-top-color: white;
+}
+
+
+header {
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    grid-area: header;
+    padding: 20px;
+    width: 100%;
+    height: 15vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    background-color: white;
+
+
+    font-family: 'Libre Baskerville', serif;
+    font-style: italic;
+    color: #002878;
+    font-size: 45px;
+    letter-spacing: -0.5px
+}
+
+main {
+    background-color: #bac8e2;
+    grid-area: main;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px 20px;
+    gap: 20px;
+}
+
+main div {
+    width: 220px;
+    max-width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 20px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+}
+
+main img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 16px;
+    box-shadow: none;
+    object-fit: contain;
+    ;
+}
+
+.subtitle {
+    font-family: 'Libre Baskerville', serif;
+    font-size: 14px;
+    color: #002878;
+    text-transform: capitalize;
+    letter-spacing: 1px;
+}
+
+.title {
+    font-family: 'Libre Baskerville', serif;
+    font-size: 42px;
+    color: #002878;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+
+.description {
+    font-family: 'Libre Baskerville', serif;
+    font-size: 16px;
+    color: #002878;
+    line-height: 1.6;
+    text-align: justify;
+    max-width: 500px;
+    margin: 20px 0;
+}
+
+#frase {
+    font-family: 'Libre Baskerville', serif;
+    font-size: 16px;
+    color: #002878;
+    margin-top: 20px;
+    font-style: italic;
+}
+
+
+
+#sobre {
+    grid-area: sobre;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+    background-color: #002878;
+
+}
+
+#sobre h2 {
+    font-family: 'Libre Baskerville', serif;
+    font-size: 24px;
+    color: WHITE;
+    font-weight: bold;
+}
+
+.SMVOL {
+    width: 80%;
+    margin: 20px auto;
+    min-height: 35vh;
+    border-radius: 10px;
+    padding: 40px;
+
+    background-image: url('/img/deve.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: #001c50;
+    font-family: 'Libre Baskerville', serif;
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: justify;
+
+    background-color: rgba(255, 255, 255, 0.85);
+    background-blend-mode: overlay;
+    text-shadow: 1px 1px 1px rgba(255, 255, 255, 0.5);
+    display: block;
+}
+
+.SMVOL h3 {
+    text-align: center;
+    color: #001c50;
+    margin-bottom: 25px;
+    font-size: 1.4em;
+    font-weight: bold;
+
+
+}
+
+p {
+    padding: 10px;
+    font-family: 'Libre Baskerville', serif;
+    font-style: italic;
+
+    font-size: 14px;
+    letter-spacing: -0.5px;
+    justify-content: center;
+    text-align: center;
+}
+
+#eventos {
+
+
+    grid-area: eventos;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+    padding: 40px 20px;
+    color: #002878;
+    justify-items: center;
+
+
+}
+
+.even {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin-bottom: 40px;
+    background-color: #002878;
+    border-radius: 20px;
+    padding: 40px 20px 60px 20px;
+}
+
+.even h3 {
+    width: 100%;
+    text-align: center;
+    margin: 0;
+    color: white;
+}
+
+#eventos .even>.card {
+    width: 100%;
+    max-width: 520px;
+    margin: 0 auto;
+}
+
+.cards-container {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 40px;
+
+}
+
+.card-description {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+    font-family: 'Libre Baskerville', serif;
+    font-style: italic;
+
+}
+
+.card {
+    font-family: 'Libre Baskerville', serif;
+    font-style: italic;
+    padding: 10px;
+}
+
+
+.card h5 {
+    font-size: 16px;
+    color: #002878;
+    font-weight: bold;
+    text-align: center;
+    font-family: 'Libre Baskerville', serif;
+    font-style: italic;
+}
+
+
+#equipos {
+    grid-area: equipos;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 40px 20px;
+    background-color: #002878;
+    color: WHITE;
+
+}
+
+
+
+.equi {
+    width: min(100%, 1080px);
+    margin: 0 auto;
+    padding: 30px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    border-radius: 20px;
+    color: #002878;
+    background-clip: padding-box;
+}
+
+.equi h4 {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.equi p {
+    max-width: 760px;
+    text-align: center;
+}
+
+#equipos .equi:nth-of-type(1) {
+    background-color: #eef2fb;
+}
+
+#equipos .equi:nth-of-type(2) {
+    background-color: #dce8f5;
+}
+
+#equipos .equi:nth-of-type(3) {
+    background-color: #c8d8ee;
+}
+
+#equipos .equi:nth-of-type(4) {
+    background-color: #b8cce4;
+}
+
+
+#galeria {
+
+    grid-area: galeria;
+    padding: 40px 20px;
+    background-color: #eef2fb;
+    text-align: center;
+
+}
+
+#galeria h2 {
+    font-family: 'Libre Baskerville', serif;
+    color: #002878;
+    margin-bottom: 30px;
+}
+
+#contacto {
+    padding: 40px 20px;
+    background-color: #f0f4ff;
+    color: #001c50;
+}
+
+#contacto h2 {
+    font-family: 'Libre Baskerville', serif;
+    text-align: center;
+    margin-bottom: 30px;
+    color: #002878;
+}
+
+.contacto-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: center;
+    max-width: 930px;
+    margin: 0 auto;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    flex: 1;
+    min-width: 280px;
+}
+
+fieldset {
+    border: 1px solid #002878;
+    border-radius: 8px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+legend {
+    font-family: 'Libre Baskerville', serif;
+    color: #002878;
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+label {
+    font-family: 'Lato', sans-serif;
+    font-size: 14px;
+    color: #001c50;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #b0c0d8;
+    border-radius: 6px;
+    font-family: 'Lato', sans-serif;
+    font-size: 14px;
+    color: #001c50;
+    margin-top: 4px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button[type="submit"] {
+    background-color: #002878;
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 8px;
+    font-family: 'Lato', sans-serif;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background-color: #001c50;
+}
+
+.info-semillero {
+    flex: 1;
+    min-width: 240px;
+    display: flex;
+    flex-direction: column;
+
+    gap: 20px;
+    background-color: #002878;
+    color: white;
+    padding: 30px;
+}
+
+.info-semillero h3 {
+    font-family: 'Libre Baskerville', serif;
+    color: white;
+    margin-bottom: 10px;
+
+
+}
+
+.info-semillero p {
+    text-align: left;
+    color: #dce8f8;
+    font-size: 14px;
+    padding: 0;
+
+
+}
+
+.info-semillero a {
+    color: #a0c4ff;
+    text-decoration: none;
+}
+
+.info-semillero a:hover {
+    text-decoration: underline;
+}
+
+.social-links {
+    display: flex;
+    gap: 18px;
+}
+
+.social-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    background-color: rgba(255, 255, 255, 0.15);
+    color: white;
+    transition: background-color 0.2s ease;
+}
+
+.social-links a:hover {
+    background-color: rgba(255, 255, 255, 0.28);
+}
+
+#social-sidebar {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    background-color: #002878;
+    color: white;
+    padding: 30px;
+    flex: 1;
+    min-width: 240px;
+}
+
+#social-sidebar h3 {
+    font-family: 'Libre Baskerville', serif;
+    color: white;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+#galeria h2 {
+    font-family: 'Libre Baskerville', serif;
+    color: #002878;
+    margin-bottom: 30px;
+}
+
+.grid-galeria {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 30px;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.grid-galeria img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.grid-galeria img:hover {
+    transform: scale(1.03);
+}
+
+#modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.85);
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+#modal.activo {
+    display: flex;
+}
+
+#modal-img {
+    max-width: 90%;
+    max-height: 90vh;
+    border-radius: 10px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+}
+
+#libros_proyectos {
+    grid-area: libros_proyectos;
+    padding: 40px 20px;
+    background-color:  white; 
+    color: #002878;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+#libros_proyectos h2 {
+    font-family: 'Libre Baskerville', serif;
+    color: #002878;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.libros-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+    align-items: center;
+}
+
+.card-libro {
+    background-color: white;
+    border-radius: 20px;
+    overflow: hidden;
+    width: 100%;
+    max-width: 380px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+    border: 1px solid #dce8f5;
+}
+
+.card-libro img {
+    border-radius: 20px 20px 0 0;
+}
+
+
+
+@media (min-width: 768px) and (max-width: 1024px) {
+
+    #eventos {
+        display: grid;
+        grid-template-rows: 0.5 1fr 1fr;
+        grid-template-areas:
+            "eventos-title "
+            "eventos-futuros "
+            "eventos-pasados";
+        gap: 30px;
+        align-items: start;
+    }
+
+    #eventos>h3 {
+        grid-area: eventos-title;
+        text-align: center;
+        width: 100%;
+    }
+
+    #eventos-futuros {
+        grid-area: eventos-futuros;
+    }
+
+    #eventos-pasados {
+        grid-area: eventos-pasados;
+    }
+
+
+    #eventos .even {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+        align-items: start;
+        justify-items: center;
+        padding: 40px 20px 60px 20px;
+    }
+
+    #eventos .even h3 {
+        grid-column: 1 / -1;
+        text-align: center;
+    }
+
+    #eventos .even>.card {
+        width: 100%;
+        max-width: 520px;
+    }
+
+
+
+
+
+
+    .equi {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 0.3fr 0.3fr 1.5fr 1.5fr;
+        grid-template-areas:
+            "titulo titulo"
+            "parrafo parrafo"
+            "tarj1 tarj2"
+            "tarj3 tarj4";
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .equi>h4 {
+        grid-area: titulo;
+        text-align: center;
+        margin: 0;
+    }
+
+    .equi>p {
+        grid-area: parrafo;
+        text-align: center;
+        margin: 0;
+    }
+
+    .equi>div:nth-child(3) {
+        grid-area: tarj1;
+    }
+
+    .equi>div:nth-child(4) {
+        grid-area: tarj2;
+    }
+
+    .equi>div:nth-child(5) {
+        grid-area: tarj3;
+    }
+
+    .equi>div:nth-child(6) {
+        grid-area: tarj4;
+    }
+
+    #libros_proyectos {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+    }
+
+  
+.libros-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+        "titulo titulo"
+        "card1 card2";
+    gap: 30px;
+    max-width: 860px;
+    width: 100%;
+    margin: auto;
+}
+
+.libros-titulo {
+    grid-area: titulo;
+    text-align: center;
+}
+.card1 {
+    grid-area: card1;
+}
+
+.card2 {
+    grid-area: card2;
+}
+
+.card-libro {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.card-libro img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+}
+
+
+
+
+@media (min-width: 1025px) {
+    body {
+
+        justify-content: center;
+        align-items: center;
+
+        width: 100vw;
+        height: 160vh;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+        grid-template-rows: 0.5fr 1fr 0.5fr 1fr 1fr 1fr 1fr1fr 1fr 0.5fr 0.5fr;
+        grid-template-areas:
+
+            "header header header header header"
+            "main main main main main"
+            "nav nav nav nav nav"
+            "sobre sobre sobre sobre sobre"
+            "eventos eventos eventos eventos eventos"
+            "equipos equipos equipos equipos equipos"
+            "galeria galeria galeria galeria galeria"
+            "libros_proyectos libros_proyectos libros_proyectos libros_proyectos libros_proyectos"
+            "contacto contacto contacto contacto contacto"
+            "social social social social social social"
+            "footer footer footer footer footer";
+
+.libros-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+        "titulo titulo"
+        "card1 card2";
+    gap: 30px;
+    max-width: 860px;
+    width: 100%;
+    margin: auto;
+}
+
+.libros-titulo {
+    grid-area: titulo;
+    text-align: center;
+}
+.card1 {
+    grid-area: card1;
+}
+
+.card2 {
+    grid-area: card2;
+}
+
+.card-libro {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.card-libro img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+
+.contenido {
+    padding: 20px;
+}
+
+.contenido h5 {
+    margin: 10px 0;
+}
+
+.contenido a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    background: #002878;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+        header p {
+            font-size: 20px;
+            margin: 0;
+        }
+
+        #main-nav {
+            width: 100vw;
+            border-top: 10px solid white;
+
+        }
+
+        #inicio {
+            max-width: 1200px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 40px 40px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: auto auto auto;
+            grid-template-areas:
+                "inicio-text inicio-titulo"
+                "inicio-imagen inicio-parrafo"
+                "inicio-imagen inicio-frase";
+
+            gap: 20px;
+            justify-content: center;
+            align-items: start;
+
+            color: white;
+            background-color: #001c50;
+        }
+
+
+
+        #inicio .subtitle {
+            color: white;
+            grid-area: inicio-text;
+            text-align: left;
+            padding-left: 20px;
+        }
+
+        #inicio .title {
+            color: white;
+            grid-area: inicio-titulo;
+            text-align: left;
+            padding-left: 20px;
+        }
+
+        #inicio .description {
+            color: white;
+            grid-area: inicio-parrafo;
+            text-align: left;
+            padding-left: 20px;
+        }
+
+        #inicio #img {
+            grid-area: inicio-imagen;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            margin: 0 auto;
+            background: none;
+            padding: 0;
+        }
+
+        #inicio #img img {
+            width: 100%;
+            max-width: 420px;
+            height: auto;
+            border-radius: 20px;
+        }
+
+        #inicio #frase {
+            color: white;
+            grid-area: inicio-frase;
+            text-align: left;
+            padding-left: 20px;
+        }
+
+        #sobre {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        #eventos {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-areas:
+                "eventos-title eventos-title"
+                "eventos-futuros eventos-pasados";
+            gap: 30px;
+            align-items: start;
+        }
+
+        #eventos>h3 {
+            grid-area: eventos-title;
+            text-align: center;
+            width: 100%;
+        }
+
+        #eventos-futuros {
+            grid-area: eventos-futuros;
+        }
+
+        #eventos-pasados {
+            grid-area: eventos-pasados;
+        }
+
+        #eventos .even {
+            width: 100%;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(280px, 1fr));
+            gap: 24px;
+            align-items: start;
+            padding: 40px 20px 60px 20px;
+            justify-items: center;
+        }
+
+        #eventos .even h3 {
+            grid-column: 1 / -1;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        #eventos .even>.card {
+            width: 100%;
+            max-width: 520px;
+        }
+
+        .SMVOL {
+            width: auto;
+            margin: 0;
+            box-sizing: border-box;
+            background: #f3f3f3;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        #equipos {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-areas:
+                "equipos-title equipos-title"
+                "equipo1 equipo2"
+                "equipo3 equipo4";
+            gap: 30px;
+            align-items: start;
+            padding: 40px 20px;
+        }
+
+        #equipos>h3 {
+            grid-area: equipos-title;
+            text-align: center;
+            margin: 0;
+        }
+
+        #equipos .equi:nth-of-type(1) {
+            grid-area: equipo1;
+        }
+
+        #equipos .equi:nth-of-type(2) {
+            grid-area: equipo2;
+        }
+
+        #equipos .equi:nth-of-type(3) {
+            grid-area: equipo3;
+        }
+
+        #equipos .equi:nth-of-type(4) {
+            grid-area: equipo4;
+        }
+
+        .equi {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 0.3fr 0.3fr 1.5fr 1.5fr;
+            grid-template-areas:
+                "titulo titulo"
+                "parrafo parrafo"
+                "tarj1 tarj2"
+                "tarj3 tarj4";
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .equi>h4 {
+            grid-area: titulo;
+            text-align: center;
+            margin: 0;
+        }
+
+        .equi>p {
+            grid-area: parrafo;
+            text-align: center;
+            margin: 0;
+        }
+
+        .equi>div:nth-child(3) {
+            grid-area: tarj1;
+        }
+
+        .equi>div:nth-child(4) {
+            grid-area: tarj2;
+        }
+
+        .equi>div:nth-child(5) {
+            grid-area: tarj3;
+        }
+
+        .equi>div:nth-child(6) {
+            grid-area: tarj4;
+        }
+
+        #contacto {
+            grid-area: contacto;
+        }
+
+        aside {
+            grid-area: aside;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            width: 100%;
+        }
+
+        footer {
+            grid-area: footer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            width: 100%;
+        }
+    }
+
+
+}

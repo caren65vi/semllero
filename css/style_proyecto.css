@@ -1,0 +1,194 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Libre Baskerville', serif;
+    font-style: italic;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+    background-color: #f4f7fc;
+    font-family: 'Libre Baskerville', serif;
+    font-style: italic;
+}
+
+p,
+li,
+a,
+button,
+small,
+.nav-link,
+.card-text,
+.list-group-item,
+.btn {
+    font-family: 'Libre Baskerville', serif;
+    font-style: italic;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    padding: 20px;
+    background-color: #002878;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#main-nav {
+    background-color: #002878;
+}
+
+#main-nav .nav-link {
+    color: white;
+}
+
+#main-nav .nav-link:hover {
+    background-color: rgba(255,255,255,0.1);
+}
+
+section {
+    padding: 60px 20px;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 28px;
+    color: #002878;
+}
+
+.container {
+    max-width: 1200px;
+}
+
+.libros-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    width: 100%;
+    justify-items: center;
+}
+
+.libro-card {
+    width: 100%;
+    max-width: 520px;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    border: none;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+}
+
+.libro-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.libro-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+}
+
+.card-body {
+    text-align: center;
+}
+
+.btn-primary {
+    background-color: #002878;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #001c50;
+}
+
+#proyectosRealizados {
+    background-color: #ffffff;
+}
+
+#seccionEducativa {
+    background-color: #eef2fb;
+}
+
+#seccionVideos,
+#seccionConvocatorias {
+    background-color: #eef2fb;
+}
+
+#seccionSpringBoot,
+#seccionNoticias,
+#seccionTestimonios {
+    background-color: #ffffff;
+}
+
+#social-sidebar {
+    background-color: #002878;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.social-links a {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: rgba(255,255,255,0.2);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background-color: white;
+    color: #002878;
+    transform: scale(1.1);
+}
+
+#footer {
+    background-color: #001c50;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+#footer p {
+    color: #dce8f8;
+    font-size: 14px;
+}
+
+@media (min-width: 768px) {
+    .libros-container {
+        grid-template-columns: repeat(2, minmax(280px, 1fr));
+        gap: 28px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .libros-container {
+        grid-template-columns: repeat(2, minmax(320px, 1fr));
+    }
+}
